@@ -1,0 +1,1137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Jackpot Cafe - A premium casino-themed café, restaurant & hookah lounge. Where Every Visit Hits The Jackpot. Reserve your table today for an unforgettable luxury dining experience.">
+    <meta name="keywords" content="Jackpot Cafe, premium cafe, casino themed cafe, hookah lounge, birthday party venue, live sports cafe, luxury restaurant, best cafe near me">
+    <meta name="author" content="Jackpot Cafe">
+    <meta name="robots" content="index, follow">
+
+    <!-- Open Graph -->
+    <meta property="og:title" content="Jackpot Cafe | Where Every Visit Hits The Jackpot">
+    <meta property="og:description" content="Premium casino-themed café, restaurant & hookah lounge. Experience luxury dining, live sports, hookah, and unforgettable celebrations.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://jackpotcafe.com">
+    <meta property="og:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1200&h=630&fit=crop">
+    <meta property="og:site_name" content="Jackpot Cafe">
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:title" content="Jackpot Cafe | Where Every Visit Hits The Jackpot">
+    <meta name="twitter:description" content="Premium casino-themed café & hookah lounge.">
+    <meta name="twitter:image" content="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=1200&h=630&fit=crop">
+
+    <title>Jackpot Cafe | Where Every Visit Hits The Jackpot</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;500;600;700;800;900&family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;0,700;1,300;1,400&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Structured Data -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@type": "Restaurant",
+        "name": "Jackpot Cafe",
+        "description": "Premium casino-themed café, restaurant & hookah lounge",
+        "url": "https://jackpotcafe.com",
+        "telephone": "+919876543210",
+        "servesCuisine": ["Indian", "Chinese", "Italian", "Continental"],
+        "priceRange": "₹₹",
+        "address": {
+            "@type": "PostalAddress",
+            "streetAddress": "123 Premium Lane, City Center",
+            "addressLocality": "New Delhi",
+            "addressRegion": "Delhi",
+            "postalCode": "110001",
+            "addressCountry": "IN"
+        },
+        "openingHours": ["Mo-Su 12:00-01:00"],
+        "aggregateRating": {
+            "@type": "AggregateRating",
+            "ratingValue": "4.7",
+            "reviewCount": "1250"
+        }
+    }
+    </script>
+</head>
+<body>
+
+    <!-- ==================== LOADING SCREEN ==================== -->
+    <div id="loading-screen" class="loading-screen" aria-hidden="true">
+        <div class="loader-content">
+            <div class="loader-logo">
+                <svg class="loader-crown" viewBox="0 0 100 60" width="80" height="48">
+                    <polygon points="10,50 20,15 35,35 50,5 65,35 80,15 90,50" fill="none" stroke="#D4AF37" stroke-width="2.5"/>
+                    <circle cx="20" cy="13" r="3" fill="#D4AF37"/>
+                    <circle cx="50" cy="3" r="3.5" fill="#D4AF37"/>
+                    <circle cx="80" cy="13" r="3" fill="#D4AF37"/>
+                    <rect x="5" y="50" width="90" height="4" rx="2" fill="#D4AF37"/>
+                </svg>
+                <h2 class="loader-text">JACKPOT CAFE</h2>
+            </div>
+            <div class="loader-roulette">
+                <svg viewBox="0 0 60 60" width="60" height="60" class="roulette-spinner">
+                    <circle cx="30" cy="30" r="28" fill="none" stroke="#D4AF37" stroke-width="1.5" stroke-dasharray="8 4" />
+                    <circle cx="30" cy="30" r="20" fill="none" stroke="#D4AF37" stroke-width="1" stroke-dasharray="4 6" />
+                    <circle cx="30" cy="30" r="4" fill="#D4AF37"/>
+                </svg>
+            </div>
+            <div class="loader-bar">
+                <div class="loader-bar-fill"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- ==================== NAVIGATION ==================== -->
+    <header id="navbar" class="navbar" role="banner">
+        <div class="nav-container">
+            <a href="#home" class="nav-logo" aria-label="Jackpot Cafe Home">
+                <svg class="logo-crown-sm" viewBox="0 0 100 60" width="36" height="22">
+                    <polygon points="10,50 20,15 35,35 50,5 65,35 80,15 90,50" fill="none" stroke="#D4AF37" stroke-width="3"/>
+                    <circle cx="20" cy="13" r="3" fill="#D4AF37"/>
+                    <circle cx="50" cy="3" r="4" fill="#D4AF37"/>
+                    <circle cx="80" cy="13" r="3" fill="#D4AF37"/>
+                    <rect x="5" y="50" width="90" height="5" rx="2.5" fill="#D4AF37"/>
+                </svg>
+                <span class="logo-text">JACKPOT<span class="gold"> CAFE</span></span>
+            </a>
+
+            <nav class="nav-menu" id="navMenu" role="navigation" aria-label="Main navigation">
+                <ul class="nav-list">
+                    <li><a href="#home" class="nav-link active" data-section="home">Home</a></li>
+                    <li><a href="#about" class="nav-link" data-section="about">About</a></li>
+                    <li><a href="#menu" class="nav-link" data-section="menu">Menu</a></li>
+                    <li><a href="#specials" class="nav-link" data-section="specials">Specials</a></li>
+                    <li><a href="#hookah" class="nav-link" data-section="hookah">Hookah</a></li>
+                    <li><a href="#sports" class="nav-link" data-section="sports">Live Sports</a></li>
+                    <li><a href="#gallery" class="nav-link" data-section="gallery">Gallery</a></li>
+                    <li><a href="#offers" class="nav-link" data-section="offers">Offers</a></li>
+                    <li><a href="#reviews" class="nav-link" data-section="reviews">Reviews</a></li>
+                    <li><a href="#contact" class="nav-link" data-section="contact">Contact</a></li>
+                    <li><a href="#booking" class="nav-link nav-cta">Reserve Table</a></li>
+                </ul>
+            </nav>
+
+            <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation menu" aria-expanded="false">
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+                <span class="hamburger-line"></span>
+            </button>
+        </div>
+    </header>
+
+    <main>
+        <!-- ==================== HERO SECTION ==================== -->
+        <section id="home" class="hero-section" role="region" aria-label="Welcome to Jackpot Cafe">
+            <div class="hero-bg">
+                <div class="hero-overlay"></div>
+                <canvas id="particleCanvas" class="hero-particles" aria-hidden="true"></canvas>
+            </div>
+
+            <!-- Floating Casino Elements -->
+            <div class="floating-elements" aria-hidden="true">
+                <div class="floating-chip chip-1">♠</div>
+                <div class="floating-chip chip-2">♦</div>
+                <div class="floating-chip chip-3">♣</div>
+                <div class="floating-chip chip-4">♥</div>
+                <div class="floating-card card-1">A♠</div>
+                <div class="floating-card card-2">K♥</div>
+            </div>
+
+            <!-- Roulette Wheel -->
+            <div class="hero-roulette" aria-hidden="true">
+                <svg viewBox="0 0 200 200" class="roulette-wheel">
+                    <circle cx="100" cy="100" r="95" fill="none" stroke="#D4AF37" stroke-width="1" opacity="0.3"/>
+                    <circle cx="100" cy="100" r="80" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.2" stroke-dasharray="12 8"/>
+                    <circle cx="100" cy="100" r="65" fill="none" stroke="#D4AF37" stroke-width="0.5" opacity="0.15" stroke-dasharray="6 10"/>
+                    <circle cx="100" cy="100" r="8" fill="#D4AF37" opacity="0.3"/>
+                    <line x1="100" y1="5" x2="100" y2="30" stroke="#D4AF37" stroke-width="0.5" opacity="0.2"/>
+                    <line x1="100" y1="170" x2="100" y2="195" stroke="#D4AF37" stroke-width="0.5" opacity="0.2"/>
+                    <line x1="5" y1="100" x2="30" y2="100" stroke="#D4AF37" stroke-width="0.5" opacity="0.2"/>
+                    <line x1="170" y1="100" x2="195" y2="100" stroke="#D4AF37" stroke-width="0.5" opacity="0.2"/>
+                </svg>
+            </div>
+
+            <div class="hero-content">
+                <div class="hero-badge reveal-up">
+                    <span class="badge-diamond">♦</span>
+                    <span>Premium Café & Hookah Lounge</span>
+                    <span class="badge-diamond">♦</span>
+                </div>
+                <h1 class="hero-title reveal-up">
+                    <span class="hero-line">Where Every Visit</span>
+                    <span class="hero-line hero-gold">Hits The Jackpot</span>
+                </h1>
+                <p class="hero-subtitle reveal-up">
+                    Step into a world of luxury dining, exquisite flavors, premium hookah, live sports, and casino-inspired elegance. Every moment at Jackpot Cafe is crafted to be extraordinary.
+                </p>
+                <div class="hero-buttons reveal-up">
+                    <a href="#booking" class="btn btn-primary">
+                        <span class="btn-icon">♠</span>
+                        Reserve Your Table
+                    </a>
+                    <a href="#menu" class="btn btn-secondary">
+                        View Our Menu
+                    </a>
+                    <a href="https://wa.me/919876543210?text=Hi%20Jackpot%20Cafe!%20I'd%20like%20to%20make%20a%20reservation." class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer" aria-label="Book via WhatsApp">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        WhatsApp
+                    </a>
+                </div>
+                <div class="hero-stats reveal-up">
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="1250">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Happy Guests</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="4">0</span>
+                        <span class="stat-decimal">.7</span>
+                        <span class="stat-star">★</span>
+                        <span class="stat-label">Google Rating</span>
+                    </div>
+                    <div class="stat-divider"></div>
+                    <div class="stat-item">
+                        <span class="stat-number" data-target="50">0</span>
+                        <span class="stat-plus">+</span>
+                        <span class="stat-label">Menu Items</span>
+                    </div>
+                </div>
+            </div>
+
+            <div class="hero-scroll" aria-hidden="true">
+                <div class="scroll-indicator">
+                    <div class="scroll-dot"></div>
+                </div>
+                <span>Scroll to Explore</span>
+            </div>
+        </section>
+
+        <!-- ==================== ABOUT SECTION ==================== -->
+        <section id="about" class="section about-section" role="region" aria-label="About Jackpot Cafe">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Our Story ♦</span>
+                    <h2 class="section-title">The <span class="gold">Jackpot</span> Experience</h2>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-content reveal-left">
+                        <h3 class="about-heading">A Destination Unlike Any Other</h3>
+                        <p class="about-text">
+                            Jackpot Cafe isn't just a café — it's an experience. Born from a passion for luxury, celebration, and unforgettable moments, we've crafted a space where casino-inspired elegance meets world-class hospitality.
+                        </p>
+                        <p class="about-text">
+                            From the moment you walk through our doors, you're enveloped in an atmosphere of sophistication — rich wood interiors, soft golden lighting, premium seating, and an ambience that turns every visit into a special occasion.
+                        </p>
+                        <p class="about-text">
+                            Whether you're here for a memorable meal with friends, a romantic evening, a birthday celebration, or simply to unwind with premium hookah while watching the big match, every moment at Jackpot Cafe is designed to be extraordinary.
+                        </p>
+
+                        <div class="about-features">
+                            <div class="about-feature">
+                                <div class="feature-icon">🍽️</div>
+                                <div>
+                                    <h4>Premium Dining</h4>
+                                    <p>Exquisite multi-cuisine menu crafted by expert chefs</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon">🎰</div>
+                                <div>
+                                    <h4>Casino Ambience</h4>
+                                    <p>Luxury interiors inspired by world-class casino lounges</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon">💨</div>
+                                <div>
+                                    <h4>Hookah Lounge</h4>
+                                    <p>Premium hookah experience in an elegant setting</p>
+                                </div>
+                            </div>
+                            <div class="about-feature">
+                                <div class="feature-icon">🏆</div>
+                                <div>
+                                    <h4>Live Sports</h4>
+                                    <p>Big screen match screenings with premium atmosphere</p>
+                                </div>
+                            </div>
+                        </div>
+
+                        <a href="#booking" class="btn btn-primary">
+                            <span class="btn-icon">♠</span>
+                            Experience Jackpot
+                        </a>
+                    </div>
+
+                    <div class="about-images reveal-right">
+                        <div class="about-img-main">
+                            <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&h=750&fit=crop&auto=format" alt="Jackpot Cafe luxury interior with warm golden lighting and premium seating" loading="lazy" width="600" height="750">
+                            <div class="img-overlay-badge">
+                                <span>Est. 2023</span>
+                            </div>
+                        </div>
+                        <div class="about-img-secondary">
+                            <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=400&h=300&fit=crop&auto=format" alt="Premium dining setup at Jackpot Cafe" loading="lazy" width="400" height="300">
+                        </div>
+                        <div class="about-experience-card">
+                            <div class="exp-number">2+</div>
+                            <div class="exp-text">Years of Premium Hospitality</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== MENU SECTION ==================== -->
+        <section id="menu" class="section menu-section" role="region" aria-label="Our Menu">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Culinary Excellence ♦</span>
+                    <h2 class="section-title">Our <span class="gold">Menu</span></h2>
+                    <p class="section-subtitle">Every dish is a winning hand, crafted with premium ingredients and served with perfection</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <!-- Menu Search & Filter -->
+                <div class="menu-controls reveal-up">
+                    <div class="menu-search">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+                        <input type="text" id="menuSearch" placeholder="Search our menu..." aria-label="Search menu items">
+                    </div>
+                    <div class="menu-filters" role="tablist" aria-label="Menu categories">
+                        <button class="filter-btn active" data-filter="all" role="tab" aria-selected="true">All</button>
+                        <button class="filter-btn" data-filter="starters" role="tab" aria-selected="false">Starters</button>
+                        <button class="filter-btn" data-filter="pizza" role="tab" aria-selected="false">Pizza</button>
+                        <button class="filter-btn" data-filter="bread" role="tab" aria-selected="false">Open Bread</button>
+                        <button class="filter-btn" data-filter="sandwich" role="tab" aria-selected="false">Sandwiches</button>
+                        <button class="filter-btn" data-filter="rice" role="tab" aria-selected="false">Rice & Noodles</button>
+                        <button class="filter-btn" data-filter="chinese" role="tab" aria-selected="false">Chinese</button>
+                        <button class="filter-btn" data-filter="pasta" role="tab" aria-selected="false">Pasta</button>
+                        <button class="filter-btn" data-filter="mocktails" role="tab" aria-selected="false">Mocktails</button>
+                        <button class="filter-btn" data-filter="shakes" role="tab" aria-selected="false">Shakes</button>
+                        <button class="filter-btn" data-filter="beverages" role="tab" aria-selected="false">Beverages</button>
+                    </div>
+                </div>
+
+                <!-- Menu Grid -->
+                <div class="menu-grid" id="menuGrid" role="tabpanel">
+                    <!-- Menu items will be dynamically generated by JavaScript -->
+                </div>
+
+                <div class="menu-cta reveal-up">
+                    <p>Can't decide? Let us help you pick the perfect meal.</p>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I%20need%20help%20choosing%20from%20the%20menu." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                        Ask on WhatsApp
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== SIGNATURE SPECIALS ==================== -->
+        <section id="specials" class="section specials-section" role="region" aria-label="Signature Specials">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Chef's Selection ♦</span>
+                    <h2 class="section-title">Signature <span class="gold">Specials</span></h2>
+                    <p class="section-subtitle">Our most beloved creations — the dishes that keep our guests coming back</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="specials-grid">
+                    <div class="special-card special-featured reveal-up">
+                        <div class="special-img">
+                            <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop&auto=format" alt="Jackpot Special Pizza - our signature creation" loading="lazy" width="600" height="400">
+                            <div class="special-badge">★ SIGNATURE</div>
+                        </div>
+                        <div class="special-content">
+                            <h3>Jackpot Special Pizza</h3>
+                            <p>Our crown jewel — a loaded masterpiece with premium toppings, artisan cheese blend, and our secret JC sauce on a perfectly baked crust.</p>
+                            <div class="special-price">₹500</div>
+                            <a href="#booking" class="btn btn-primary btn-sm">Order Now</a>
+                        </div>
+                    </div>
+
+                    <div class="special-card reveal-up">
+                        <div class="special-img">
+                            <img src="https://images.unsplash.com/photo-1612874742237-6526221588e3?w=400&h=300&fit=crop&auto=format" alt="Baked Maggie JC Special" loading="lazy" width="400" height="300">
+                            <div class="special-badge">JC SPECIAL</div>
+                        </div>
+                        <div class="special-content">
+                            <h3>Baked Maggie</h3>
+                            <p>Our signature twist on a classic — baked to perfection with premium cheese and secret seasonings.</p>
+                            <div class="special-price">₹199</div>
+                        </div>
+                    </div>
+
+                    <div class="special-card reveal-up">
+                        <div class="special-img">
+                            <img src="https://images.unsplash.com/photo-1513456852971-30c0b8199d4d?w=400&h=300&fit=crop&auto=format" alt="Veg Cheese Nachos JC Special" loading="lazy" width="400" height="300">
+                            <div class="special-badge">JC SPECIAL</div>
+                        </div>
+                        <div class="special-content">
+                            <h3>Veg Cheese Nachos</h3>
+                            <p>Crispy nachos loaded with melted cheese, fresh veggies, and our signature toppings.</p>
+                            <div class="special-price">₹259</div>
+                        </div>
+                    </div>
+
+                    <div class="special-card reveal-up">
+                        <div class="special-img">
+                            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c?w=400&h=300&fit=crop&auto=format" alt="Mac and Cheese premium dish" loading="lazy" width="400" height="300">
+                            <div class="special-badge">POPULAR</div>
+                        </div>
+                        <div class="special-content">
+                            <h3>Mac and Cheese</h3>
+                            <p>Creamy, rich, and indulgent — our mac and cheese is pure comfort elevated to luxury.</p>
+                            <div class="special-price">₹380</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== HOOKAH LOUNGE ==================== -->
+        <section id="hookah" class="section hookah-section" role="region" aria-label="Hookah Lounge">
+            <div class="hookah-bg" aria-hidden="true">
+                <div class="smoke-effect smoke-1"></div>
+                <div class="smoke-effect smoke-2"></div>
+                <div class="smoke-effect smoke-3"></div>
+            </div>
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Premium Lounge ♦</span>
+                    <h2 class="section-title">The <span class="gold">Hookah</span> Lounge</h2>
+                    <p class="section-subtitle">An elevated lounge experience where luxury meets relaxation</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="hookah-grid">
+                    <div class="hookah-content reveal-left">
+                        <h3 class="hookah-heading">Unwind in Luxury</h3>
+                        <p class="hookah-text">
+                            Our hookah lounge is a sanctuary of sophistication — plush seating, ambient golden lighting, and an atmosphere designed for premium relaxation. Whether you're catching up with friends or enjoying a quiet evening, our lounge offers an experience that's second to none.
+                        </p>
+                        <div class="hookah-features">
+                            <div class="hookah-feature">
+                                <span class="hf-icon">✦</span>
+                                <span>Premium Ambience</span>
+                            </div>
+                            <div class="hookah-feature">
+                                <span class="hf-icon">✦</span>
+                                <span>Luxury Seating</span>
+                            </div>
+                            <div class="hookah-feature">
+                                <span class="hf-icon">✦</span>
+                                <span>Exclusive Flavors</span>
+                            </div>
+                            <div class="hookah-feature">
+                                <span class="hf-icon">✦</span>
+                                <span>Private Zones</span>
+                            </div>
+                            <div class="hookah-feature">
+                                <span class="hf-icon">✦</span>
+                                <span>Perfect for Groups</span>
+                            </div>
+                            <div class="hookah-feature">
+                                <span class="hf-icon">✦</span>
+                                <span>Instagram-Worthy Setting</span>
+                            </div>
+                        </div>
+                        <div class="hookah-buttons">
+                            <a href="#booking" class="btn btn-primary">Book Lounge</a>
+                            <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20book%20the%20hookah%20lounge." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">WhatsApp Booking</a>
+                        </div>
+                    </div>
+                    <div class="hookah-images reveal-right">
+                        <div class="hookah-img-main">
+                            <img src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=600&h=700&fit=crop&auto=format" alt="Premium hookah lounge interior at Jackpot Cafe" loading="lazy" width="600" height="700">
+                        </div>
+                        <div class="hookah-img-accent">
+                            <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=300&h=300&fit=crop&auto=format" alt="Luxury lounge seating area" loading="lazy" width="300" height="300">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== LIVE SPORTS ==================== -->
+        <section id="sports" class="section sports-section" role="region" aria-label="Live Sports">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Game Night ♦</span>
+                    <h2 class="section-title">Live <span class="gold">Sports</span></h2>
+                    <p class="section-subtitle">Watch every match on the big screen with friends, food, and an electric atmosphere</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="sports-grid">
+                    <div class="sports-main reveal-up">
+                        <div class="sports-img">
+                            <img src="https://images.unsplash.com/photo-1489944440615-453fc2b6a9a9?w=800&h=500&fit=crop&auto=format" alt="Live cricket screening at Jackpot Cafe on big screens" loading="lazy" width="800" height="500">
+                            <div class="sports-live-badge">
+                                <span class="live-dot"></span>
+                                LIVE SCREENINGS
+                            </div>
+                        </div>
+                    </div>
+                    <div class="sports-features">
+                        <div class="sports-card reveal-up">
+                            <div class="sports-card-icon">🏏</div>
+                            <h4>Cricket Nights</h4>
+                            <p>IPL, World Cup, and all major cricket matches live on big screens</p>
+                        </div>
+                        <div class="sports-card reveal-up">
+                            <div class="sports-card-icon">📺</div>
+                            <h4>Big Screens</h4>
+                            <p>Multiple large HD screens for the perfect viewing experience</p>
+                        </div>
+                        <div class="sports-card reveal-up">
+                            <div class="sports-card-icon">🍔</div>
+                            <h4>Match Day Menu</h4>
+                            <p>Special combos and quick bites designed for game nights</p>
+                        </div>
+                        <div class="sports-card reveal-up">
+                            <div class="sports-card-icon">👥</div>
+                            <h4>Group Seating</h4>
+                            <p>Premium group seating to enjoy the match with your squad</p>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="sports-cta reveal-up">
+                    <h3>Next Big Match?</h3>
+                    <p>Reserve your spot before it fills up!</p>
+                    <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20book%20seats%20for%20the%20live%20match%20screening." class="btn btn-primary" target="_blank" rel="noopener noreferrer">Reserve for Match Night</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== GALLERY ==================== -->
+        <section id="gallery" class="section gallery-section" role="region" aria-label="Gallery">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Visual Tour ♦</span>
+                    <h2 class="section-title">Our <span class="gold">Gallery</span></h2>
+                    <p class="section-subtitle">A glimpse into the Jackpot experience — luxury, celebrations, and unforgettable moments</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="gallery-filters reveal-up">
+                    <button class="gallery-filter-btn active" data-gallery-filter="all">All</button>
+                    <button class="gallery-filter-btn" data-gallery-filter="interior">Interior</button>
+                    <button class="gallery-filter-btn" data-gallery-filter="food">Food</button>
+                    <button class="gallery-filter-btn" data-gallery-filter="celebration">Celebrations</button>
+                    <button class="gallery-filter-btn" data-gallery-filter="lounge">Lounge</button>
+                </div>
+
+                <div class="gallery-grid" id="galleryGrid">
+                    <div class="gallery-item" data-category="interior" tabindex="0" role="button" aria-label="View luxury interior photo">
+                        <img src="https://images.unsplash.com/photo-1514933651103-005eec06c04b?w=600&h=400&fit=crop&auto=format" alt="Luxury café interior with golden ambient lighting" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Interior</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="food" tabindex="0" role="button" aria-label="View gourmet food photo">
+                        <img src="https://images.unsplash.com/photo-1565299624946-b28f40a0ae38?w=600&h=400&fit=crop&auto=format" alt="Premium pizza served at Jackpot Cafe" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Food</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="celebration" tabindex="0" role="button" aria-label="View birthday celebration photo">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&h=400&fit=crop&auto=format" alt="Birthday celebration setup with decorations" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Celebrations</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="lounge" tabindex="0" role="button" aria-label="View hookah lounge photo">
+                        <img src="https://images.unsplash.com/photo-1527661591475-527312dd65f5?w=600&h=400&fit=crop&auto=format" alt="Premium hookah lounge seating" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Lounge</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="interior" tabindex="0" role="button" aria-label="View bar area photo">
+                        <img src="https://images.unsplash.com/photo-1517248135467-4c7edcad34c4?w=600&h=400&fit=crop&auto=format" alt="Elegant restaurant dining area" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Interior</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="food" tabindex="0" role="button" aria-label="View pasta dish photo">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=600&h=400&fit=crop&auto=format" alt="Gourmet food presentation" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Food</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="celebration" tabindex="0" role="button" aria-label="View friends group celebration">
+                        <img src="https://images.unsplash.com/photo-1529543544282-ea99407407c9?w=600&h=400&fit=crop&auto=format" alt="Friends celebrating at Jackpot Cafe" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Celebrations</span>
+                        </div>
+                    </div>
+                    <div class="gallery-item" data-category="lounge" tabindex="0" role="button" aria-label="View premium lounge seating photo">
+                        <img src="https://images.unsplash.com/photo-1536935338788-846bb9981813?w=600&h=400&fit=crop&auto=format" alt="Premium lounge experience" loading="lazy" width="600" height="400">
+                        <div class="gallery-overlay">
+                            <span class="gallery-icon">+</span>
+                            <span class="gallery-label">Lounge</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Lightbox -->
+            <div class="lightbox" id="lightbox" role="dialog" aria-label="Image viewer" aria-hidden="true">
+                <button class="lightbox-close" aria-label="Close image viewer">&times;</button>
+                <button class="lightbox-prev" aria-label="Previous image">&#10094;</button>
+                <button class="lightbox-next" aria-label="Next image">&#10095;</button>
+                <img class="lightbox-img" id="lightboxImg" src="" alt="">
+            </div>
+        </section>
+
+        <!-- ==================== OFFERS ==================== -->
+        <section id="offers" class="section offers-section" role="region" aria-label="Special Offers">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Exclusive Deals ♦</span>
+                    <h2 class="section-title">Special <span class="gold">Offers</span></h2>
+                    <p class="section-subtitle">Hit the jackpot with our unbeatable deals and exclusive offers</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="offers-grid">
+                    <div class="offer-card reveal-up">
+                        <div class="offer-ribbon">HOT</div>
+                        <div class="offer-icon">🎂</div>
+                        <h3 class="offer-title">Birthday Bash</h3>
+                        <p class="offer-desc">Celebrate your special day with a complimentary cake & special decorations when you book a birthday party of 10+ guests.</p>
+                        <div class="offer-validity">Valid all week</div>
+                        <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20book%20a%20birthday%20party%20at%20Jackpot%20Cafe." class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Book Now</a>
+                    </div>
+
+                    <div class="offer-card reveal-up">
+                        <div class="offer-ribbon">NEW</div>
+                        <div class="offer-icon">🍕</div>
+                        <h3 class="offer-title">Combo Jackpot</h3>
+                        <p class="offer-desc">Any Pizza + 2 Mocktails at a special combo price. The perfect pairing for the perfect evening.</p>
+                        <div class="offer-validity">Mon - Thu</div>
+                        <a href="#menu" class="btn btn-primary btn-sm">View Menu</a>
+                    </div>
+
+                    <div class="offer-card reveal-up">
+                        <div class="offer-ribbon">SAVE</div>
+                        <div class="offer-icon">👥</div>
+                        <h3 class="offer-title">Group Special</h3>
+                        <p class="offer-desc">Groups of 6+ get 15% off on the total bill. More friends, more savings, more fun!</p>
+                        <div class="offer-validity">All week</div>
+                        <a href="https://wa.me/919876543210?text=Hi!%20We're%20a%20group%20and%20want%20to%20book%20a%20table." class="btn btn-primary btn-sm" target="_blank" rel="noopener noreferrer">Reserve</a>
+                    </div>
+
+                    <div class="offer-card reveal-up">
+                        <div class="offer-ribbon">🏏</div>
+                        <div class="offer-icon">📺</div>
+                        <h3 class="offer-title">Match Day Mania</h3>
+                        <p class="offer-desc">Special match day combos during live cricket screenings. Watch, cheer, and feast!</p>
+                        <div class="offer-validity">Match days only</div>
+                        <a href="#sports" class="btn btn-primary btn-sm">Learn More</a>
+                    </div>
+
+                    <div class="offer-card reveal-up">
+                        <div class="offer-ribbon">❤️</div>
+                        <div class="offer-icon">💑</div>
+                        <h3 class="offer-title">Date Night</h3>
+                        <p class="offer-desc">Exclusive couple's table with complimentary dessert and candlelight ambience every Friday & Saturday.</p>
+                        <div class="offer-validity">Fri & Sat</div>
+                        <a href="#booking" class="btn btn-primary btn-sm">Book Table</a>
+                    </div>
+
+                    <div class="offer-card reveal-up">
+                        <div class="offer-ribbon">🎉</div>
+                        <div class="offer-icon">🎊</div>
+                        <h3 class="offer-title">Festival Fiesta</h3>
+                        <p class="offer-desc">Special festival menus and decorations during Diwali, Holi, Christmas, and New Year's celebrations.</p>
+                        <div class="offer-validity">Festival season</div>
+                        <a href="#contact" class="btn btn-primary btn-sm">Inquire</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BIRTHDAY & PARTY BOOKING ==================== -->
+        <section id="birthday" class="section birthday-section" role="region" aria-label="Birthday and Party Booking">
+            <div class="birthday-bg" aria-hidden="true"></div>
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Celebrations ♦</span>
+                    <h2 class="section-title">Birthday & <span class="gold">Party</span> Booking</h2>
+                    <p class="section-subtitle">Make your celebration legendary at Jackpot Cafe — where every party is a winner</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="birthday-grid">
+                    <div class="birthday-content reveal-left">
+                        <h3>Celebrate in Style</h3>
+                        <p>From intimate birthday dinners to grand party celebrations, Jackpot Cafe transforms your special occasions into unforgettable experiences.</p>
+
+                        <div class="birthday-packages">
+                            <div class="package-card">
+                                <h4>🎂 Birthday Package</h4>
+                                <ul>
+                                    <li>♦ Premium table decoration</li>
+                                    <li>♦ Complimentary cake (10+ guests)</li>
+                                    <li>♦ Birthday special menu</li>
+                                    <li>♦ Photography assistance</li>
+                                    <li>♦ Personalized birthday banner</li>
+                                </ul>
+                            </div>
+                            <div class="package-card">
+                                <h4>🎉 Party Package</h4>
+                                <ul>
+                                    <li>♦ Private/semi-private area</li>
+                                    <li>♦ Custom decorations</li>
+                                    <li>♦ Curated party menu</li>
+                                    <li>♦ Premium hookah setup</li>
+                                    <li>♦ Music & entertainment</li>
+                                </ul>
+                            </div>
+                        </div>
+
+                        <div class="birthday-buttons">
+                            <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20book%20a%20birthday%20party%20at%20Jackpot%20Cafe.%20Please%20share%20the%20details." class="btn btn-primary" target="_blank" rel="noopener noreferrer">
+                                Book Birthday Party
+                            </a>
+                            <a href="https://wa.me/919876543210?text=Hi!%20I'm%20interested%20in%20booking%20a%20private%20party%20at%20Jackpot%20Cafe." class="btn btn-secondary" target="_blank" rel="noopener noreferrer">
+                                Book Private Party
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="birthday-visual reveal-right">
+                        <img src="https://images.unsplash.com/photo-1530103862676-de8c9debad1d?w=600&h=700&fit=crop&auto=format" alt="Birthday party celebration setup at Jackpot Cafe with premium decorations" loading="lazy" width="600" height="700">
+                        <div class="birthday-float-card">
+                            <div class="bfc-emoji">🎰</div>
+                            <div class="bfc-text">100+ Celebrations Hosted</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== REVIEWS ==================== -->
+        <section id="reviews" class="section reviews-section" role="region" aria-label="Customer Reviews">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Guest Love ♦</span>
+                    <h2 class="section-title">What Our <span class="gold">Guests</span> Say</h2>
+                    <p class="section-subtitle">Real experiences from real guests — the reviews speak for themselves</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="reviews-slider" id="reviewsSlider">
+                    <div class="reviews-track" id="reviewsTrack">
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <p class="review-text">"Absolutely loved the ambience! The casino-themed interior is so unique and Instagram-worthy. The Jackpot Special Pizza is a must-try. Will definitely come back!"</p>
+                            <div class="review-author">
+                                <div class="review-avatar">R</div>
+                                <div>
+                                    <h4>Rahul S.</h4>
+                                    <span>Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <p class="review-text">"Celebrated my birthday here and it was magical! The decorations, the staff, the food — everything was perfect. Best birthday party venue in the city!"</p>
+                            <div class="review-author">
+                                <div class="review-avatar">P</div>
+                                <div>
+                                    <h4>Priya M.</h4>
+                                    <span>Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <p class="review-text">"The hookah lounge is pure luxury. So comfortable and the ambience is incredible. Great for unwinding with friends after a long week. Premium experience!"</p>
+                            <div class="review-author">
+                                <div class="review-avatar">A</div>
+                                <div>
+                                    <h4>Amit K.</h4>
+                                    <span>Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <p class="review-text">"Watched the IPL final here with my squad. The big screens, the atmosphere, the food combos — it felt like being in a stadium but way more comfortable!"</p>
+                            <div class="review-author">
+                                <div class="review-avatar">V</div>
+                                <div>
+                                    <h4>Vikram R.</h4>
+                                    <span>Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="4.5 out of 5 stars">★★★★★</div>
+                            <p class="review-text">"Date night spot! The ambience is romantic yet fun. Loved the pasta and mocktails. The staff made us feel so special. Already planning our next visit."</p>
+                            <div class="review-author">
+                                <div class="review-avatar">N</div>
+                                <div>
+                                    <h4>Neha & Rohan</h4>
+                                    <span>Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="review-card">
+                            <div class="review-stars" aria-label="5 out of 5 stars">★★★★★</div>
+                            <p class="review-text">"Brought my corporate team here for a casual outing. Everyone loved it! The group seating, the vibe, the food variety — perfect for team outings."</p>
+                            <div class="review-author">
+                                <div class="review-avatar">S</div>
+                                <div>
+                                    <h4>Sandeep G.</h4>
+                                    <span>Google Review</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="reviews-controls">
+                        <button class="review-btn review-prev" aria-label="Previous reviews">&#10094;</button>
+                        <div class="review-dots" id="reviewDots"></div>
+                        <button class="review-btn review-next" aria-label="Next reviews">&#10095;</button>
+                    </div>
+                </div>
+
+                <div class="reviews-summary reveal-up">
+                    <div class="summary-rating">
+                        <span class="big-rating">4.7</span>
+                        <div class="summary-stars">★★★★★</div>
+                        <span class="summary-count">1,250+ Reviews on Google</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== BOOKING / RESERVATION ==================== -->
+        <section id="booking" class="section booking-section" role="region" aria-label="Table Reservation">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Reserve ♦</span>
+                    <h2 class="section-title">Book Your <span class="gold">Table</span></h2>
+                    <p class="section-subtitle">Secure your spot at Jackpot Cafe — walk-ins welcome, reservations recommended</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="booking-grid">
+                    <div class="booking-form-wrapper reveal-left">
+                        <form class="booking-form" id="bookingForm" novalidate>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookName">Full Name *</label>
+                                    <input type="text" id="bookName" name="name" placeholder="Your name" required aria-required="true">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookPhone">Phone Number *</label>
+                                    <input type="tel" id="bookPhone" name="phone" placeholder="+91 98765 43210" required aria-required="true">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookDate">Date *</label>
+                                    <input type="date" id="bookDate" name="date" required aria-required="true">
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookTime">Time *</label>
+                                    <input type="time" id="bookTime" name="time" required aria-required="true">
+                                </div>
+                            </div>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="bookGuests">Number of Guests *</label>
+                                    <select id="bookGuests" name="guests" required aria-required="true">
+                                        <option value="">Select guests</option>
+                                        <option value="1-2">1-2 Guests</option>
+                                        <option value="3-4">3-4 Guests</option>
+                                        <option value="5-6">5-6 Guests</option>
+                                        <option value="7-10">7-10 Guests</option>
+                                        <option value="10+">10+ Guests</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="bookType">Booking Type *</label>
+                                    <select id="bookType" name="type" required aria-required="true">
+                                        <option value="">Select type</option>
+                                        <option value="dining">Regular Dining</option>
+                                        <option value="birthday">Birthday Party</option>
+                                        <option value="party">Private Party</option>
+                                        <option value="hookah">Hookah Lounge</option>
+                                        <option value="sports">Match Screening</option>
+                                        <option value="corporate">Corporate Event</option>
+                                    </select>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label for="bookMessage">Special Requests</label>
+                                <textarea id="bookMessage" name="message" placeholder="Any special requests, dietary requirements, or occasion details..." rows="4"></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-full">
+                                <span class="btn-icon">♠</span>
+                                Confirm Reservation via WhatsApp
+                            </button>
+                            <p class="form-note">Your reservation will be confirmed via WhatsApp. We typically respond within 15 minutes.</p>
+                        </form>
+                    </div>
+
+                    <div class="booking-info reveal-right">
+                        <div class="booking-card">
+                            <h3>Quick Booking</h3>
+                            <p>Prefer to book directly? Reach us instantly:</p>
+                            <div class="quick-booking-options">
+                                <a href="https://wa.me/919876543210?text=Hi!%20I'd%20like%20to%20reserve%20a%20table%20at%20Jackpot%20Cafe." class="quick-book-btn whatsapp" target="_blank" rel="noopener noreferrer">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                                    Book via WhatsApp
+                                </a>
+                                <a href="tel:+919876543210" class="quick-book-btn phone">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+                                    Call to Reserve
+                                </a>
+                            </div>
+                        </div>
+
+                        <div class="booking-card">
+                            <h3>Opening Hours</h3>
+                            <div class="hours-list">
+                                <div class="hours-row">
+                                    <span>Monday - Thursday</span>
+                                    <span class="hours-time">12:00 PM - 12:00 AM</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span>Friday - Saturday</span>
+                                    <span class="hours-time">12:00 PM - 1:00 AM</span>
+                                </div>
+                                <div class="hours-row">
+                                    <span>Sunday</span>
+                                    <span class="hours-time">12:00 PM - 12:00 AM</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="booking-card booking-tip">
+                            <div class="tip-icon">💡</div>
+                            <h4>Pro Tip</h4>
+                            <p>Book 2 hours early on weekends and match days for the best seating. Groups of 10+ get priority reservations!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- ==================== CONTACT ==================== -->
+        <section id="contact" class="section contact-section" role="region" aria-label="Contact Information">
+            <div class="container">
+                <div class="section-header reveal-up">
+                    <span class="section-badge">♦ Get in Touch ♦</span>
+                    <h2 class="section-title">Visit <span class="gold">Us</span></h2>
+                    <p class="section-subtitle">We'd love to welcome you. Find us easily or reach out anytime.</p>
+                    <div class="section-divider">
+                        <span class="divider-diamond">♦</span>
+                    </div>
+                </div>
+
+                <div class="contact-grid">
+                    <div class="contact-info reveal-left">
+                        <div class="contact-card">
+                            <div class="contact-icon">📍</div>
+                            <div>
+                                <h4>Our Location</h4>
+                                <p>123 Premium Lane, City Center<br>New Delhi, Delhi 110001</p>
+                                <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="contact-link">Get Directions →</a>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">📞</div>
+                            <div>
+                                <h4>Phone</h4>
+                                <p><a href="tel:+919876543210">+91 98765 43210</a></p>
+                                <p><a href="tel:+919876543211">+91 98765 43211</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">💬</div>
+                            <div>
+                                <h4>WhatsApp</h4>
+                                <p><a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">+91 98765 43210</a></p>
+                            </div>
+                        </div>
+
+                        <div class="contact-card">
+                            <div class="contact-icon">🕐</div>
+                            <div>
+                                <h4>Hours</h4>
+                                <p>Mon-Thu: 12 PM - 12 AM<br>Fri-Sat: 12 PM - 1 AM<br>Sunday: 12 PM - 12 AM</p>
+                            </div>
+                        </div>
+
+                        <div class="contact-socials">
+                            <a href="https://instagram.com/jackpotcafe" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Instagram">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                            </a>
+                            <a href="https://facebook.com/jackpotcafe" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on Facebook">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+                            </a>
+                            <a href="https://youtube.com/@jackpotcafe" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Follow us on YouTube">
+                                <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="contact-map reveal-right">
+                        <div class="map-wrapper">
+                            <iframe 
+                                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3501.6743!2d77.2090!3d28.6328!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMjjCsDM3JzU4LjEiTiA3N8KwMTInMzIuNCJF!5e0!3m2!1sen!2sin!4v1234567890"
+                                width="100%" 
+                                height="450" 
+                                style="border:0;" 
+                                allowfullscreen="" 
+                                loading="lazy" 
+                                referrerpolicy="no-referrer-when-downgrade"
+                                title="Jackpot Cafe location on Google Maps">
+                            </iframe>
+                        </div>
+                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-full" style="margin-top:1rem;">
+                            📍 Get Directions
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" role="contentinfo">
+        <div class="container">
+            <div class="footer-grid">
+                <div class="footer-brand">
+                    <a href="#home" class="footer-logo" aria-label="Jackpot Cafe Home">
+                        <svg class="logo-crown-sm" viewBox="0 0 100 60" width="40" height="24">
+                            <polygon points="10,50 20,15 35,35 50,5 65,35 80,15 90,50" fill="none" stroke="#D4AF37" stroke-width="3"/>
+                            <circle cx="20" cy="13" r="3" fill="#D4AF37"/>
+                            <circle cx="50" cy="3" r="4" fill="#D4AF37"/>
+                            <circle cx="80" cy="13" r="3" fill="#D4AF37"/>
+                            <rect x="5" y="50" width="90" height="5" rx="2.5" fill="#D4AF37"/>
+                        </svg>
+                        <span class="footer-logo-text">JACKPOT<span class="gold"> CAFE</span></span>
+                    </a>
+                    <p class="footer-tagline">"Where Every Visit Hits The Jackpot"</p>
+                    <p class="footer-desc">Premium casino-themed café, restaurant & hookah lounge. Experience luxury dining, live sports, and unforgettable celebrations.</p>
+                    <div class="footer-socials">
+                        <a href="https://instagram.com/jackpotcafe" target="_blank" rel="noopener noreferrer" aria-label="Instagram">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+                        </a>
+                        <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer" aria-label="WhatsApp">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+                        </a>
+                        <a href="https://maps.google.com" target="_blank" rel="noopener noreferrer" aria-label="Google Maps">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0C7.802 0 4 3.403 4 7.602 4 11.8 7.469 16.812 12 24c4.531-7.188 8-12.2 8-16.398C20 3.403 16.199 0 12 0zm0 11a3 3 0 110-6 3 3 0 010 6z"/></svg>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About Us</a></li>
+                        <li><a href="#menu">Our Menu</a></li>
+                        <li><a href="#specials">Specials</a></li>
+                        <li><a href="#gallery">Gallery</a></li>
+                        <li><a href="#reviews">Reviews</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-links">
+                    <h4>Experience</h4>
+                    <ul>
+                        <li><a href="#hookah">Hookah Lounge</a></li>
+                        <li><a href="#sports">Live Sports</a></li>
+                        <li><a href="#birthday">Birthday Booking</a></li>
+                        <li><a href="#offers">Special Offers</a></li>
+                        <li><a href="#booking">Reserve Table</a></li>
+                        <li><a href="#contact">Contact Us</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-contact">
+                    <h4>Contact</h4>
+                    <p>📍 123 Premium Lane, City Center<br>New Delhi, Delhi 110001</p>
+                    <p>📞 <a href="tel:+919876543210">+91 98765 43210</a></p>
+                    <p>💬 <a href="https://wa.me/919876543210" target="_blank" rel="noopener noreferrer">WhatsApp Us</a></p>
+                    <p>🕐 Open Daily: 12 PM onwards</p>
+                </div>
+            </div>
+
+            <div class="footer-bottom">
+                <div class="footer-divider"></div>
+                <div class="footer-bottom-content">
+                    <p>&copy; 2024 Jackpot Cafe. All rights reserved.</p>
+                    <p class="footer-credit">Crafted with ♦ for premium experiences</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- ==================== WHATSAPP FLOATING BUTTON ==================== -->
+    <a href="https://wa.me/919876543210?text=Hi%20Jackpot%20Cafe!%20I'd%20like%20to%20know%20more." class="whatsapp-float" target="_blank" rel="noopener noreferrer" aria-label="Chat with us on WhatsApp" id="whatsappFloat">
+        <svg width="28" height="28" viewBox="0 0 24 24" fill="white"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413z"/></svg>
+    </a>
+
+    <!-- ==================== BACK TO TOP ==================== -->
+    <button class="back-to-top" id="backToTop" aria-label="Back to top">
+        <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="18 15 12 9 6 15"/></svg>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+</html>
